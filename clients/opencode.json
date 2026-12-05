@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "oairoute-docs": {
+      "type": "remote",
+      "url": "https://www.oairoute.com/mcp",
+      "enabled": true
+    }
+  }
+}

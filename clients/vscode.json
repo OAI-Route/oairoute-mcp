@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "oairoute-docs": {
+      "type": "http",
+      "url": "https://www.oairoute.com/mcp"
+    }
+  }
+}
